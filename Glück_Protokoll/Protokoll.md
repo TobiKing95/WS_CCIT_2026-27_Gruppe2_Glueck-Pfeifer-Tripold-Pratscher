@@ -26,4 +26,10 @@ digitalwrite: 68ms
 gpio_set_level: 59ms
 Register: 10ms 
 
+# 25.11.2026 
 
+- krank (abwesend)
+
+# 2.12.2026
+- Hardware besorgt 
+- Ausbaustufe 3 vervollständigt 
